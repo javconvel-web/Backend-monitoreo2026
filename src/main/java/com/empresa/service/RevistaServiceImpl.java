@@ -57,4 +57,14 @@ public class RevistaServiceImpl implements RevistaService {
     public List<Revista> buscarPorRangoFechaCreacion(LocalDate fechaInicio, LocalDate fechaFin) {
         return revistaRepository.findByFechaCreacionBetween(fechaInicio, fechaFin);
     }
+    
+    @Override
+    public List<Revista> consultaDinamica(
+            String nombre,
+            LocalDate fechaCreacion,
+            int idTipoRevista,
+            int idPais,
+            int estado) {
+        return revistaRepository.consultaDinamica(nombre, fechaCreacion, idTipoRevista, idPais, estado);
+    }
 }

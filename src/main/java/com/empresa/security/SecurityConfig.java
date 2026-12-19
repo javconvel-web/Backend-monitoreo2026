@@ -60,7 +60,10 @@ public class SecurityConfig   {
         					.requestMatchers("/api/modalidad/**").permitAll()
         					.requestMatchers("/api/docente/**").permitAll()
         					.requestMatchers("/api/ubigeo/**").permitAll()
-							.requestMatchers("/api/autor/**").permitAll()        					
+							.requestMatchers("/api/autor/**").permitAll() 
+							.requestMatchers("/api/proveedor/**").permitAll()
+							.requestMatchers("/api/revistas").permitAll()
+							.requestMatchers("/api/autor").permitAll()
         .anyRequest()
         .authenticated());
         

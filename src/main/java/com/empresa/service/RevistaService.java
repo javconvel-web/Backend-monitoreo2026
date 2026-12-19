@@ -13,4 +13,10 @@ public interface RevistaService {
     Revista actualizar(Integer id, Revista revista);
     boolean eliminar(Integer id);
     List<Revista> buscarPorRangoFechaCreacion(LocalDate fechaInicio, LocalDate fechaFin);
+    List<Revista> consultaDinamica(
+            String nombre,
+            LocalDate fechaCreacion,
+            int idTipoRevista,
+            int idPais,
+            int estado);
 }
